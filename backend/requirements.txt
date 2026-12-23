@@ -1,0 +1,16 @@
+# Web API
+Django==6.1.4
+djangorestframework==3.18.3
+
+# LangChain
+langchain-core==1.9.6
+langchain-text-splitters==1.2.0   # RecursiveCharacterTextSplitter
+langchain-community==0.4.2        # PyPDFLoader, BM25Retriever, FAISS, HuggingFaceCrossEncoder (package is archived; see README)
+langchain-classic==1.1.0          # EnsembleRetriever, ContextualCompressionRetriever, CrossEncoderReranker
+langchain-huggingface==1.3.0      # HuggingFaceEmbeddings
+
+# Engines behind those classes
+pypdf==7.4.2                      # PDF text extraction
+rank-bm25==0.2.2                  # BM25 keyword scoring
+faiss-cpu==1.16.1                 # vector index
+sentence-transformers==6.3.0      # embedding and cross-encoder models (installs PyTorch)
